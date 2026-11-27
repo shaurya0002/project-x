@@ -63,11 +63,13 @@ export default function Navbar() {
         
         <div className={`nav-links ${isOpen ? 'active' : ''}`}>
           {/* Main sections redirecting using our smart scrolling helper */}
+          <a href="#achievers" className="nav-link" onClick={(e) => handleNavClick(e, '/', '#achievers')}>Achievers</a>
           <a href="#about" className="nav-link" onClick={(e) => handleNavClick(e, '/', '#about')}>About</a>
           <a href="#lineup" className="nav-link" onClick={(e) => handleNavClick(e, '/', '#lineup')}>Lineup</a>
           <a href="#gallery" className="nav-link" onClick={(e) => handleNavClick(e, '/', '#gallery')}>Gallery</a>
 
         </div>
+
       </div>
     </nav>
   );

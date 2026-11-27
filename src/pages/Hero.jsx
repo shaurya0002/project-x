@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion';
-import { Link } from 'react-router-dom';
 import pravahLogo from '../assets/images/pravah-title-logo.png';
 import './Hero.css';
+
 
 export default function Hero() {
   return (
@@ -47,21 +47,19 @@ export default function Hero() {
           JOIN THE CHAOS!
         </motion.p>
 
-        {/* Action buttons animation */}
+        {/* Action button animation */}
         <motion.div 
           className="hero-buttons"
           initial={{ y: 30, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
           transition={{ delay: 0.9, duration: 0.8 }}
         >
-          <Link to="/register" className="hero-btn primary-btn">Register Now</Link>
-
-          <a href="#lineup" className="hero-btn secondary-btn">
+          <a href="#lineup" className="hero-btn primary-btn">
             Meet the Band
           </a>
-
         </motion.div>
       </div>
+
 
       
       

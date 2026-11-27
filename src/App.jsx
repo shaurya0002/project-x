@@ -4,7 +4,6 @@ import Navbar from './components/Navbar';
 import Home from './pages/Home';
 import Register from './pages/Register';
 import TeamPage from './pages/TeamPage';
-import Events from './pages/Events';
 import Footer from './components/Footer';
 
 function App(){
@@ -15,7 +14,6 @@ function App(){
 
         <Routes>
           <Route path="/" element={<Home />} />
-          <Route path="/events" element={<Events />} />
           <Route path="/register" element={<Register />} />
           <Route path="/lineup/:teamId" element={<TeamPage />} />
         </Routes>
