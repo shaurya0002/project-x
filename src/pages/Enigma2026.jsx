@@ -1,12 +1,17 @@
 import { useState, useEffect } from 'react';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 import './Enigma2026.css';
+import Ansh from '../assets/images/ansh.jpeg'
+import Raviansh from '../assets/images/raviansh.jpeg'
+import Ravikant from '../assets/images/ravikant.jpeg'
+import VedAryan from '../assets/images/vedaryan.jpeg'
 
 const ENIGMA_SLIDES = [
   // 📸 Replace with your local photos from /public (e.g. "/enigma/live1.jpg")
-  { id: 1, src: "/enigma1.jpg", alt: "ENIGMA 2026 Stage" },
-  { id: 2, src: "/enigma2.jpg", alt: "ENIGMA 2026 Crowd" },
-  { id: 3, src: "/enigma3.jpg", alt: "ENIGMA 2026 Performance" },
+  { id: 1, src: Raviansh, alt: "ENIGMA 2026 Ravikant and Ansh Concert" },
+  { id: 2, src: Ansh, alt: "ENIGMA 2026 Ansh Concert" },
+  { id: 3, src: Ravikant, alt: "ENIGMA 2026 Ravikant Concert" },
+  { id: 4, src: VedAryan, alt: "ENIGMA 2026 Ved Aryan Concert"}
 ];
 
 export default function Enigma2026() {
@@ -71,10 +76,7 @@ export default function Enigma2026() {
         {/* ✍️ EDIT YOUR PARAGRAPH HERE */}
         <div className="enigma-content">
           <p className="enigma-text">
-            ENIGMA 2026 is UCER’s defining collegiate music and cultural festival, 
-            bringing together high-voltage live sets, roaring basslines, and unforgettable 
-            crowd energy. From headline band battles to electric acoustic encores, 
-            Pravah takes center stage to deliver a night of pure sonic euphoria.
+            The talented vocalists and rappers of Pravah took the stage at Enigma 2026, UGI, delivering an electrifying musical performance that kept the audience hooked. With powerful vocals, captivating rap verses, infectious energy, and an unforgettable stage presence, they transformed the evening into a celebration of music and talent. Their performance truly set the stage alight, making it one of the memorable highlights of Enigma 2026!
           </p>
         </div>
 
